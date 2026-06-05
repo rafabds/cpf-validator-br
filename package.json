@@ -1,0 +1,49 @@
+{
+  "name": "cpf-validator-br",
+  "version": "0.1.0",
+  "description": "Lightweight JavaScript utilities to validate, format and clean Brazilian CPF numbers.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch"
+  },
+  "keywords": [
+    "cpf",
+    "cpf-validator",
+    "brazilian-cpf",
+    "validate-cpf",
+    "cpf-format",
+    "javascript",
+    "brazil",
+    "document-validator"
+  ],
+  "author": "Rafael Barros",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rafa-bs220/cpf-validator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rafa-bs220/cpf-validator/issues"
+  },
+  "homepage": "https://github.com/rafa-bs220/cpf-validator#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
